@@ -1,0 +1,20 @@
+{
+  "name": "qcloud_python_sts",
+  "package": "qcloud-python-sts",
+  "version": "1.0.0",
+  "title": "مكتبة qcloud_python_sts — مكتبة sts للغة APL للغة APL",
+  "description": "مكتبة sts للغة APL. كلمات عربية للغة APL تلف حزمة sts.",
+  "entry": "qcloud_python_sts_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qcloud-python-sts"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qcloud_python_sts"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qcloud_python_sts"
+}
