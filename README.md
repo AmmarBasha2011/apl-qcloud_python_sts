@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة qcloud_python_sts للغة APL
 
 مكتبة sts للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sts`.
